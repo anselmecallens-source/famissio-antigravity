@@ -7,7 +7,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'src', 'data', 'facebookPosts.json');
 const MEDIA_DIR = path.join(ROOT, 'public', 'assets', 'images', 'facebook');
 
-const PAGE_ID = process.env.FACEBOOK_PAGE_ID || '100064620877860';
+const PAGE_ID = process.env.FACEBOOK_PAGE_ID || '108524034407006';
 const PAGE_URL = 'https://www.facebook.com/famissio';
 const GRAPH_VERSION = 'v21.0';
 const USER_AGENT =
@@ -219,9 +219,23 @@ async function probePhotoPage(fbid) {
   };
 }
 
+async function fetchAllGraph(edge, params) {
+  const items = [];
+  let url = `https://graph.facebook.com/${GRAPH_VERSION}/${PAGE_ID}/${edge}?${params}`;
+  for (let page = 0; url && page < 50; page++) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`Graph ${edge} HTTP ${res.status}: ${await res.text()}`);
+    const data = await res.json();
+    items.push(...(data.data || []));
+    url = data.paging?.next || null;
+  }
+  return items;
+}
+
 async function syncViaGraphApi(token, existingIds) {
   console.log('Mode: Meta Graph API v21.0');
   const discovered = [];
+  const updates = new Map();
 
   const postsParams = new URLSearchParams({
     access_token: token,
@@ -234,20 +248,26 @@ async function syncViaGraphApi(token, existingIds) {
     fields: 'id,description,title,created_time,permalink_url,length,embeddable,picture,thumbnails{uri,is_preferred,width,height}',
   });
 
-  const [postsRes, videosRes] = await Promise.all([
-    fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${PAGE_ID}/published_posts?${postsParams}`),
-    fetch(`https://graph.facebook.com/${GRAPH_VERSION}/${PAGE_ID}/videos?${videosParams}`),
+  const [allPosts, allVideos] = await Promise.all([
+    fetchAllGraph('published_posts', postsParams),
+    fetchAllGraph('videos', videosParams),
   ]);
+  console.log(`Graph API : ${allPosts.length} posts publiés, ${allVideos.length} vidéos (pagination complète).`);
 
-  if (!postsRes.ok) throw new Error(`Graph published_posts HTTP ${postsRes.status}: ${await postsRes.text()}`);
-  if (!videosRes.ok) throw new Error(`Graph videos HTTP ${videosRes.status}: ${await videosRes.text()}`);
-
-  const postsData = await postsRes.json();
-  const videosData = await videosRes.json();
-
-  for (const vid of videosData.data || []) {
+  for (const vid of allVideos) {
     const numId = extractNumericId(vid.id);
-    if (!numId || existingIds.has(numId)) continue;
+    if (!numId) continue;
+    if (existingIds.has(numId)) {
+      const text = (vid.description || vid.title || '').trim();
+      updates.set(numId, {
+        ...(text ? { text } : {}),
+        ...(vid.created_time
+          ? { date: formatFrenchDate(vid.created_time), isoDate: vid.created_time.slice(0, 10), createdAt: vid.created_time }
+          : {}),
+        ...(formatDuration(vid.length) ? { duration: formatDuration(vid.length) } : {}),
+      });
+      continue;
+    }
 
     const permalink = vid.permalink_url
       ? vid.permalink_url.startsWith('http')
@@ -278,9 +298,22 @@ async function syncViaGraphApi(token, existingIds) {
     existingIds.add(numId);
   }
 
-  for (const post of postsData.data || []) {
+  for (const post of allPosts) {
     const numId = extractNumericId(post.id);
-    if (!numId || existingIds.has(numId)) continue;
+    if (!numId) continue;
+    if (existingIds.has(numId)) {
+      const text = (post.message || post.story || '').trim();
+      if (!updates.has(numId)) {
+        updates.set(numId, {
+          ...(text ? { text } : {}),
+          ...(post.created_time
+            ? { date: formatFrenchDate(post.created_time), isoDate: post.created_time.slice(0, 10), createdAt: post.created_time }
+            : {}),
+          ...(post.permalink_url ? { url: post.permalink_url } : {}),
+        });
+      }
+      continue;
+    }
 
     const att = post.attachments?.data?.[0];
     const attType = att?.type || '';
@@ -324,7 +357,7 @@ async function syncViaGraphApi(token, existingIds) {
     existingIds.add(numId);
   }
 
-  return discovered;
+  return { discovered, updates };
 }
 
 async function dismissSoftDialog(page) {
@@ -494,23 +527,37 @@ async function main() {
   const existingIds = new Set(existingPosts.map((p) => extractNumericId(p.id)).filter(Boolean));
   const token = process.env.FACEBOOK_PAGE_TOKEN;
 
-  const newPosts = token
-    ? await syncViaGraphApi(token, existingIds)
-    : await syncViaPublicPlaywright(existingIds);
+  let newPosts = [];
+  let updates = new Map();
+  if (token) {
+    ({ discovered: newPosts, updates } = await syncViaGraphApi(token, existingIds));
+  } else {
+    newPosts = await syncViaPublicPlaywright(existingIds);
+  }
 
-  if (newPosts.length === 0) {
-    console.log('Aucune nouvelle publication détectée — dataset inchangé.');
+  let refreshed = 0;
+  const refreshedExisting = existingPosts.map((post) => {
+    const upd = updates.get(extractNumericId(post.id));
+    if (!upd || Object.keys(upd).length === 0) return post;
+    const changed = Object.entries(upd).some(([k, v]) => post[k] !== v);
+    if (!changed) return post;
+    refreshed++;
+    return { ...post, ...upd };
+  });
+
+  if (newPosts.length === 0 && refreshed === 0) {
+    console.log('Aucune nouvelle publication ni mise à jour détectée — dataset inchangé.');
     return;
   }
 
-  const merged = sortPosts([...newPosts, ...existingPosts]);
+  const merged = sortPosts([...newPosts, ...refreshedExisting]);
   const updated = {
     ...dataset,
     updatedAt: new Date().toISOString(),
     posts: merged,
   };
 
-  console.log(`${newPosts.length} nouvelle(s) publication(s) ajoutée(s) (total : ${merged.length}).`);
+  console.log(`${newPosts.length} nouvelle(s) publication(s) ajoutée(s), ${refreshed} rafraîchie(s) (total : ${merged.length}).`);
   if (DRY_RUN) {
     console.log('Mode --dry-run : aucun fichier modifié.');
     return;
