@@ -369,6 +369,32 @@ function InlineReelPlayer({ post }) {
   const embedWidth = isLandscape ? 320 : 225;
   const embedUrl = isEmbeddable ? buildVideoEmbedUrl(post.url, embedWidth) : null;
 
+  // Vidéo hébergée sur le site (embed Facebook bloqué, ex. musique sous licence) :
+  // lecture directe sur place, comme les autres publications.
+  if (post.videoSrc) {
+    return (
+      <div
+        style={{
+          position: 'relative',
+          width: '100%',
+          aspectRatio: '4 / 5',
+          borderRadius: 12,
+          overflow: 'hidden',
+          background: '#0f1115',
+        }}
+      >
+        <video
+          src={post.videoSrc}
+          poster={post.thumbnail || undefined}
+          controls
+          playsInline
+          preload="none"
+          style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+        />
+      </div>
+    );
+  }
+
   // Pour les réels utilisant une musique sous licence bloquée en embed par Facebook
   if (!isEmbeddable) {
     return (
