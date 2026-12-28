@@ -6,6 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'src', 'data', 'facebookPosts.json');
 const MEDIA_DIR = path.join(ROOT, 'public', 'assets', 'images', 'facebook');
+const VIDEO_DIR = path.join(ROOT, 'public', 'assets', 'videos', 'facebook');
 
 const PAGE_ID = process.env.FACEBOOK_PAGE_ID || '108524034407006';
 const PAGE_URL = 'https://www.facebook.com/famissio';
@@ -105,6 +106,30 @@ async function downloadImage(url, filename) {
   }
   await fs.writeFile(target, buf);
   return `/assets/images/facebook/${filename}`;
+}
+
+async function downloadVideo(url, filename) {
+  if (!url || !url.startsWith('http')) return null;
+  if (DRY_RUN || CHECK_ONLY) return `/assets/videos/facebook/${filename}`;
+  await fs.mkdir(VIDEO_DIR, { recursive: true });
+  const target = path.join(VIDEO_DIR, filename);
+  try {
+    await fs.access(target);
+    return `/assets/videos/facebook/${filename}`;
+  } catch { /* pas encore téléchargée */ }
+  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+  if (!res.ok) {
+    console.warn(`  ! Échec téléchargement vidéo ${filename}: HTTP ${res.status}`);
+    return null;
+  }
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.byteLength < 10000 || buf.byteLength > 24 * 1024 * 1024) {
+    console.warn(`  ! Vidéo ignorée ${filename}: ${buf.byteLength} bytes`);
+    return null;
+  }
+  await fs.writeFile(target, buf);
+  console.log(`  + Vidéo hébergée localement : ${filename} (${Math.round(buf.byteLength/1024)} Ko)`);
+  return `/assets/videos/facebook/${filename}`;
 }
 
 async function probeVideoPlugin(videoUrl) {
@@ -233,7 +258,7 @@ async function fetchAllGraph(edge, params) {
   return items;
 }
 
-async function syncViaGraphApi(token, existingIds) {
+async function syncViaGraphApi(token, existingIds, existingById = new Map()) {
   console.log('Mode: Meta Graph API v21.0');
   const discovered = [];
   const updates = new Map();
@@ -246,7 +271,7 @@ async function syncViaGraphApi(token, existingIds) {
   const videosParams = new URLSearchParams({
     access_token: token,
     limit: '50',
-    fields: 'id,description,title,created_time,permalink_url,length,embeddable,picture,thumbnails{uri,is_preferred,width,height}',
+    fields: 'id,description,title,created_time,permalink_url,length,embeddable,source,picture,thumbnails{uri,is_preferred,width,height}',
   });
 
   const [allPosts, allVideos] = await Promise.all([
@@ -260,7 +285,13 @@ async function syncViaGraphApi(token, existingIds) {
     if (!numId) continue;
     if (existingIds.has(numId)) {
       const text = (vid.description || vid.title || '').trim();
+      const existing = existingById.get(numId);
+      let videoSrc;
+      if (existing && existing.embeddable === false && !existing.videoSrc && vid.source) {
+        videoSrc = await downloadVideo(vid.source, `reel-${numId}.mp4`);
+      }
       updates.set(numId, {
+        ...(videoSrc ? { videoSrc } : {}),
         ...(text ? { text } : {}),
         ...(vid.created_time
           ? { date: formatFrenchDate(vid.created_time), isoDate: vid.created_time.slice(0, 10), createdAt: vid.created_time }
@@ -282,6 +313,10 @@ async function syncViaGraphApi(token, existingIds) {
       vid.picture;
     const localThumb = thumbSrc ? await downloadImage(thumbSrc, `reel-${numId}.jpg`) : null;
     const plugin = await probeVideoPlugin(permalink);
+    const embeddable = vid.embeddable !== false && plugin.embeddable;
+    const videoSrc = !embeddable && vid.source
+      ? await downloadVideo(vid.source, `reel-${numId}.mp4`)
+      : null;
 
     discovered.push({
       id: `reel-${numId}`,
@@ -293,7 +328,8 @@ async function syncViaGraphApi(token, existingIds) {
       text: (vid.description || vid.title || '').trim(),
       thumbnail: localThumb || undefined,
       url: permalink,
-      embeddable: vid.embeddable !== false && plugin.embeddable,
+      embeddable,
+      ...(videoSrc ? { videoSrc } : {}),
       embedAspect: plugin.embedAspect,
     });
     existingIds.add(numId);
@@ -577,7 +613,7 @@ async function main() {
   let newPosts = [];
   let updates = new Map();
   if (token) {
-    ({ discovered: newPosts, updates } = await syncViaGraphApi(token, existingIds));
+    ({ discovered: newPosts, updates } = await syncViaGraphApi(token, existingIds, new Map(existingPosts.map((p) => [extractNumericId(p.id), p]))));
   } else {
     newPosts = await syncViaPublicPlaywright(existingIds);
   }
