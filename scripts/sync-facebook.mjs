@@ -357,6 +357,52 @@ async function syncViaGraphApi(token, existingIds) {
     existingIds.add(numId);
   }
 
+  // Albums photos (anciens albums inclus, absents de published_posts)
+  const albumsParams = new URLSearchParams({
+    access_token: token,
+    limit: '50',
+    fields: 'id,name,description,created_time,link,count,photos.limit(100){images,name,created_time}',
+  });
+  let allAlbums = [];
+  try {
+    allAlbums = await fetchAllGraph('albums', albumsParams);
+  } catch (err) {
+    console.warn(`  ! Albums non récupérés : ${err.message}`);
+  }
+  console.log(`Graph API : ${allAlbums.length} albums photos.`);
+  const skipAlbum = /photos de profil|photos de couverture|profile pictures|cover photos|photos du journal|timeline photos/i;
+  for (const album of allAlbums) {
+    const numId = extractNumericId(album.id);
+    if (!numId || existingIds.has(numId)) continue;
+    if (!album.count || skipAlbum.test(album.name || '')) continue;
+    const remoteImages = [];
+    for (const photo of album.photos?.data || []) {
+      const best = (photo.images || []).slice().sort((a, b) => (b.width || 0) - (a.width || 0))[0];
+      if (best?.source) remoteImages.push(best.source);
+    }
+    if (remoteImages.length === 0) continue;
+    const localImages = [];
+    for (let i = 0; i < remoteImages.length; i++) {
+      const saved = await downloadImage(
+        remoteImages[i],
+        `post-${numId}-${String(i + 1).padStart(2, '0')}.jpg`
+      );
+      if (saved) localImages.push(saved);
+    }
+    if (localImages.length === 0) continue;
+    discovered.push({
+      id: `post-${numId}`,
+      type: 'post',
+      date: formatFrenchDate(album.created_time),
+      isoDate: (album.created_time || '').slice(0, 10),
+      createdAt: album.created_time || undefined,
+      text: (album.description || album.name || '').trim(),
+      images: localImages,
+      url: album.link || `https://www.facebook.com/media/set/?set=a.${numId}`,
+    });
+    existingIds.add(numId);
+  }
+
   return { discovered, updates };
 }
 
