@@ -21,8 +21,9 @@ const PAGE_STEP = 6;
 
 function extractNumericId(raw) {
   if (!raw) return '';
-  const m = String(raw).match(/(\d{10,})/);
-  return m ? m[1] : String(raw);
+  // Les IDs de posts Graph sont composites « PAGEID_POSTID » : garder le dernier segment.
+  const parts = String(raw).match(/\d{10,}/g);
+  return parts ? parts[parts.length - 1] : String(raw);
 }
 
 function buildVideoEmbedUrl(url, width = 225) {
