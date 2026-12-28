@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:53:57.085Z",
+  "updatedAt": "2026-12-28T19:14:53.853Z",
   "page": {
     "name": "Famissio",
     "handle": "@Famissio",
@@ -32,7 +32,8 @@
       "text": "Ce sont eux nos petits saints de France ! 🇫🇷🔥\n#catolic #mission #famissio #trend  #generationleonxiv",
       "thumbnail": "/assets/images/facebook/reel-1272456545071004.jpg",
       "url": "https://www.facebook.com/reel/1272456545071004/",
-      "createdAt": "2026-10-29T06:30:48+0000"
+      "createdAt": "2026-10-29T06:30:48+0000",
+      "videoSrc": "/assets/videos/facebook/reel-1272456545071004.mp4"
     },
     {
       "id": "reel-1058182377245232",
@@ -175,7 +176,8 @@
       "thumbnail": "/assets/images/facebook/reel-1417847643745669.jpg",
       "url": "https://www.facebook.com/reel/1417847643745669/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-1417847643745669.mp4"
     },
     {
       "id": "reel-2565591417197793",
@@ -189,7 +191,8 @@
       "thumbnail": "/assets/images/facebook/reel-2565591417197793.jpg",
       "url": "https://www.facebook.com/100064620877860/videos/2565591417197793/",
       "createdAt": "2026-10-25T08:15:35+0000",
-      "duration": "0:32"
+      "duration": "0:32",
+      "videoSrc": "/assets/videos/facebook/reel-2565591417197793.mp4"
     },
     {
       "id": "post-1582118063952208",
@@ -302,7 +305,8 @@
       "thumbnail": "/assets/images/facebook/reel-2340973546380725.jpg",
       "url": "https://www.facebook.com/reel/2340973546380725/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-2340973546380725.mp4"
     },
     {
       "id": "post-1262702622560422",
@@ -614,7 +618,8 @@
       "thumbnail": "/assets/images/facebook/reel-905872641110943.jpg",
       "url": "https://www.facebook.com/reel/905872641110943/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-905872641110943.mp4"
     },
     {
       "id": "reel-1067184584859440",
@@ -627,7 +632,8 @@
       "thumbnail": "/assets/images/facebook/reel-1067184584859440.jpg",
       "url": "https://www.facebook.com/reel/1067184584859440/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-1067184584859440.mp4"
     },
     {
       "id": "reel-864458265878853",
@@ -640,7 +646,8 @@
       "thumbnail": "/assets/images/facebook/reel-864458265878853.jpg",
       "url": "https://www.facebook.com/reel/864458265878853/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-864458265878853.mp4"
     },
     {
       "id": "reel-1071800534403082",
@@ -653,7 +660,8 @@
       "thumbnail": "/assets/images/facebook/reel-1071800534403082.jpg",
       "url": "https://www.facebook.com/reel/1071800534403082/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-1071800534403082.mp4"
     },
     {
       "id": "post-954995096664511",
@@ -884,7 +892,8 @@
       "thumbnail": "/assets/images/facebook/reel-1679365595873244.jpg",
       "url": "https://www.facebook.com/reel/1679365595873244/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-1679365595873244.mp4"
     },
     {
       "id": "post-674427631387927",
@@ -1252,7 +1261,8 @@
       "thumbnail": "/assets/images/facebook/reel-490728439680891.jpg",
       "url": "https://www.facebook.com/1658721876291826/videos/490728439680891",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-490728439680891.mp4"
     },
     {
       "id": "reel-674887360623517",
@@ -1265,7 +1275,8 @@
       "thumbnail": "/assets/images/facebook/reel-674887360623517.jpg",
       "url": "https://www.facebook.com/reel/674887360623517/",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-674887360623517.mp4"
     },
     {
       "id": "reel-826924728426386",
@@ -1278,7 +1289,8 @@
       "thumbnail": "/assets/images/facebook/reel-826924728426386.jpg",
       "url": "https://www.facebook.com/1658721876291826/videos/826924728426386",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-826924728426386.mp4"
     },
     {
       "id": "post-473850121445680",
@@ -1718,7 +1730,8 @@
       "thumbnail": "/assets/images/facebook/reel-248337744011935.jpg",
       "url": "https://www.facebook.com/1658721876291826/videos/248337744011935",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-248337744011935.mp4"
     },
     {
       "id": "reel-743860340347444",
@@ -1757,7 +1770,8 @@
       "thumbnail": "/assets/images/facebook/reel-973618306536149.jpg",
       "url": "https://www.facebook.com/1658721876291826/videos/973618306536149",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-973618306536149.mp4"
     },
     {
       "id": "reel-304839887899499",
@@ -1770,7 +1784,8 @@
       "thumbnail": "/assets/images/facebook/reel-304839887899499.jpg",
       "url": "https://www.facebook.com/1658721876291826/videos/304839887899499",
       "embeddable": false,
-      "embedAspect": "9/16"
+      "embedAspect": "9/16",
+      "videoSrc": "/assets/videos/facebook/reel-304839887899499.mp4"
     },
     {
       "id": "post-341461307779943",
@@ -1926,6 +1941,18 @@
       "url": "https://www.facebook.com/1658721876291826/posts/256928622899879"
     },
     {
+      "id": "post-244646380794770",
+      "type": "post",
+      "date": "6 juin 2021",
+      "isoDate": "2021-06-06",
+      "createdAt": "2021-06-06T07:15:50+0000",
+      "text": "https://www.diocese-limoges.fr/annee-famille-amoris-laetitia-19-mars-2021-26-juin-2022/amoris-laetitia-la-vocation-de-la-famille-video-3\n\n« Avec le même regard de tendresse et de miséricorde que portait Jésus, l’Église veut accompagner les familles et faire de chaque famille un pilier de l’évangélisation. Je veux vous dire une chose : par le sacrement du mariage, chaque famille reçoit la grâce de devenir une lumière dans les ténèbres du monde. »\n\nPape François",
+      "images": [
+        "/assets/images/facebook/post-244646380794770-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/244646380794770"
+    },
+    {
       "id": "post-200022921923783",
       "type": "post",
       "date": "31 mars 2021",
@@ -2017,6 +2044,18 @@
         "/assets/images/facebook/post-117037436888999-01.jpg"
       ],
       "url": "https://www.facebook.com/1658721876291826/posts/117037436888999"
+    },
+    {
+      "id": "post-117035056889237",
+      "type": "post",
+      "date": "24 novembre 2020",
+      "isoDate": "2020-11-24",
+      "createdAt": "2020-11-24T20:52:50+0000",
+      "text": "https://emmanuel.info/missionnaire-en-famille-paroisses-rurales/?utm_source=Emmanuel+Actualités+(newsletter+hebdomadaire)&utm_campaign=a1a99ab3b4-EMAIL_CAMPAIGN_2020_02_10_08_55_COPY_01&utm_medium=email&utm_term=0_8206a83b91-a1a99ab3b4-123672805",
+      "images": [
+        "/assets/images/facebook/post-117035056889237-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/117035056889237"
     },
     {
       "id": "post-117032883556121",
