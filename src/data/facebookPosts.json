@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:42:59.043Z",
+  "updatedAt": "2026-12-28T17:53:57.085Z",
   "page": {
     "name": "Famissio",
     "handle": "@Famissio",
@@ -196,7 +196,7 @@
       "type": "post",
       "date": "21 octobre 2026",
       "isoDate": "2026-10-21",
-      "text": "L’emoji qu’on a vs l’emoji qu’on mérite : petit clin d’œil missionnaire avant le départ !",
+      "text": "Ils manque quelques emojis à nos claviers pour montrer ce qu’on vit à Famissio ! Et même avec, rien ne remplace ces moments forts vécus avec Dieu et les autres 🧡                                                                              #famissio #mission #catholic #emojis",
       "images": [
         "/assets/images/facebook/emoji-01.jpg",
         "/assets/images/facebook/emoji-02.jpg",
@@ -206,7 +206,29 @@
         "/assets/images/facebook/emoji-06.jpg",
         "/assets/images/facebook/emoji-07.jpg"
       ],
-      "url": "https://www.facebook.com/famissio/posts/pfbid02uqZ823JoV2sp654zAdzbZfxR8D32b6Uhkfq29EtJZy4CaJCdGwHJLHrArgCGm1CLl"
+      "url": "https://www.facebook.com/1658721876291826/posts/1582118063952208",
+      "createdAt": "2026-10-21T12:39:36+0000"
+    },
+    {
+      "id": "post-1580112610819420",
+      "type": "post",
+      "date": "19 octobre 2026",
+      "isoDate": "2026-10-19",
+      "text": "Hâte de vous retrouver 🧡",
+      "images": [
+        "/assets/images/facebook/bilan-01.jpg",
+        "/assets/images/facebook/bilan-02.jpg",
+        "/assets/images/facebook/bilan-03.jpg",
+        "/assets/images/facebook/bilan-04.jpg",
+        "/assets/images/facebook/bilan-05.jpg",
+        "/assets/images/facebook/bilan-06.jpg",
+        "/assets/images/facebook/bilan-07.jpg",
+        "/assets/images/facebook/bilan-08.jpg",
+        "/assets/images/facebook/bilan-09.jpg",
+        "/assets/images/facebook/bilan-10.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/1580112610819420",
+      "createdAt": "2026-10-19T12:59:58+0000"
     },
     {
       "id": "reel-1419096089757498",
@@ -222,24 +244,39 @@
       "embedAspect": "9/16"
     },
     {
-      "id": "post-1580112610819420",
+      "id": "post-1265826588914692",
       "type": "post",
-      "date": "19 octobre 2026",
-      "isoDate": "2026-10-19",
-      "text": "Cette année, Famissio c’est : 391 personnes, 69 religieux, 53 % de jeunes et 43 % de nouveaux répartis dans 8 paroisses pour annoncer le Christ !",
+      "date": "1 novembre 2025",
+      "isoDate": "2025-11-01",
+      "createdAt": "2025-11-01T18:55:35+0000",
+      "text": "Que de belles rencontres pour annoncer Jésus ! Quels beaux moments de prières et de fêtes !",
       "images": [
-        "/assets/images/facebook/bilan-01.jpg",
-        "/assets/images/facebook/bilan-02.jpg",
-        "/assets/images/facebook/bilan-03.jpg",
-        "/assets/images/facebook/bilan-04.jpg",
-        "/assets/images/facebook/bilan-05.jpg",
-        "/assets/images/facebook/bilan-06.jpg",
-        "/assets/images/facebook/bilan-07.jpg",
-        "/assets/images/facebook/bilan-08.jpg",
-        "/assets/images/facebook/bilan-09.jpg",
-        "/assets/images/facebook/bilan-10.jpg"
+        "/assets/images/facebook/post-1265826588914692-01.jpg",
+        "/assets/images/facebook/post-1265826588914692-02.jpg",
+        "/assets/images/facebook/post-1265826588914692-03.jpg",
+        "/assets/images/facebook/post-1265826588914692-04.jpg",
+        "/assets/images/facebook/post-1265826588914692-05.jpg",
+        "/assets/images/facebook/post-1265826588914692-06.jpg",
+        "/assets/images/facebook/post-1265826588914692-07.jpg",
+        "/assets/images/facebook/post-1265826588914692-08.jpg",
+        "/assets/images/facebook/post-1265826588914692-09.jpg",
+        "/assets/images/facebook/post-1265826588914692-10.jpg",
+        "/assets/images/facebook/post-1265826588914692-11.jpg",
+        "/assets/images/facebook/post-1265826588914692-12.jpg"
       ],
-      "url": "https://www.facebook.com/famissio/posts/pfbid02iQsJbVDTygmYiR6ZjQFds5txUbPu141A4zkeGmPKqXBoxACwBUKWkt4ZCdQ4GbwWl"
+      "url": "https://www.facebook.com/1658721876291826/posts/1265826588914692"
+    },
+    {
+      "id": "post-1264710775692940",
+      "type": "post",
+      "date": "31 octobre 2025",
+      "isoDate": "2025-10-31",
+      "createdAt": "2025-10-31T15:12:02+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-1264710775692940-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/1264710775692940"
     },
     {
       "id": "reel-805061475567911",
@@ -268,6 +305,109 @@
       "embedAspect": "9/16"
     },
     {
+      "id": "post-1262702622560422",
+      "type": "post",
+      "date": "29 octobre 2025",
+      "isoDate": "2025-10-29",
+      "createdAt": "2025-10-29T08:05:46+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-1262702622560422-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/1262702622560422"
+    },
+    {
+      "id": "post-1069864248510928",
+      "type": "post",
+      "date": "19 mars 2025",
+      "isoDate": "2025-03-19",
+      "createdAt": "2025-03-19T08:28:42+0000",
+      "text": "LES Responsables de groupe Famissio se retrouvent pour se former et préparer la mission Toussaint 2026 dans le Limousin et en Charente !",
+      "images": [
+        "/assets/images/facebook/post-1069864248510928-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/1069864248510928"
+    },
+    {
+      "id": "post-1069863721844314",
+      "type": "post",
+      "date": "19 mars 2025",
+      "isoDate": "2025-03-19",
+      "createdAt": "2025-03-19T08:27:32+0000",
+      "text": "Les Responsables de groupe Famissio se retrouvent pour se former et préparer la mission Toussaint 2026 dans le Limousin et en Charente !",
+      "images": [
+        "/assets/images/facebook/post-1069863721844314-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/1069863721844314"
+    },
+    {
+      "id": "post-977816931048994",
+      "type": "post",
+      "date": "17 novembre 2024",
+      "isoDate": "2024-11-17",
+      "createdAt": "2024-11-17T11:02:40+0000",
+      "text": "Mission Toussaint 2024\nAlma Misionera",
+      "images": [
+        "/assets/images/facebook/post-977816931048994-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/977816931048994"
+    },
+    {
+      "id": "post-977193987777955",
+      "type": "post",
+      "date": "16 novembre 2024",
+      "isoDate": "2024-11-16",
+      "createdAt": "2024-11-16T13:44:23+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-977193987777955-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/977193987777955"
+    },
+    {
+      "id": "post-970740055090015",
+      "type": "post",
+      "date": "7 novembre 2024",
+      "isoDate": "2024-11-07",
+      "createdAt": "2024-11-07T21:54:51+0000",
+      "text": "A la rencontre de nos contemporains",
+      "images": [
+        "/assets/images/facebook/post-970740055090015-01.jpg",
+        "/assets/images/facebook/post-970740055090015-02.jpg",
+        "/assets/images/facebook/post-970740055090015-03.jpg",
+        "/assets/images/facebook/post-970740055090015-04.jpg",
+        "/assets/images/facebook/post-970740055090015-05.jpg",
+        "/assets/images/facebook/post-970740055090015-06.jpg",
+        "/assets/images/facebook/post-970740055090015-07.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/970740055090015"
+    },
+    {
+      "id": "post-970736938423660",
+      "type": "post",
+      "date": "7 novembre 2024",
+      "isoDate": "2024-11-07",
+      "createdAt": "2024-11-07T21:47:25+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-970736938423660-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/970736938423660"
+    },
+    {
+      "id": "post-969996685164352",
+      "type": "post",
+      "date": "6 novembre 2024",
+      "isoDate": "2024-11-06",
+      "createdAt": "2024-11-06T21:13:57+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-969996685164352-01.jpg",
+        "/assets/images/facebook/post-969996685164352-02.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/969996685164352"
+    },
+    {
       "id": "reel-892345776383556",
       "type": "reel",
       "date": "6 novembre 2024",
@@ -279,6 +419,43 @@
       "url": "https://www.facebook.com/reel/892345776383556/",
       "createdAt": "2024-11-06T21:13:38+0000",
       "duration": "0:10"
+    },
+    {
+      "id": "post-969001191930568",
+      "type": "post",
+      "date": "5 novembre 2024",
+      "isoDate": "2024-11-05",
+      "createdAt": "2024-11-05T13:44:16+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-969001191930568-01.jpg",
+        "/assets/images/facebook/post-969001191930568-02.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/969001191930568"
+    },
+    {
+      "id": "post-968967335267287",
+      "type": "post",
+      "date": "5 novembre 2024",
+      "isoDate": "2024-11-05",
+      "createdAt": "2024-11-05T12:47:18+0000",
+      "text": "https://www.midilibre.fr/2024/11/05/la-croix-de-la-mission-sur-le-foirail-de-mende-a-ete-renovee-par-des-benevoles-pendant-les-vacances-12302899.php",
+      "images": [
+        "/assets/images/facebook/post-968967335267287-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/968967335267287"
+    },
+    {
+      "id": "post-967514765412544",
+      "type": "post",
+      "date": "3 novembre 2024",
+      "isoDate": "2024-11-03",
+      "createdAt": "2024-11-03T14:02:09+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-967514765412544-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/967514765412544"
     },
     {
       "id": "reel-1085194059902306",
@@ -294,6 +471,28 @@
       "embedAspect": "16/9"
     },
     {
+      "id": "post-967072595456761",
+      "type": "post",
+      "date": "3 novembre 2024",
+      "isoDate": "2024-11-02",
+      "createdAt": "2024-11-02T23:08:23+0000",
+      "text": "Une belle semaine de mission dans les dioceses de Rodez, Mende, St Flour et Séez s'achève.  Que de belles rencontres ! Quelle fraternité !",
+      "images": [
+        "/assets/images/facebook/post-967072595456761-01.jpg",
+        "/assets/images/facebook/post-967072595456761-02.jpg",
+        "/assets/images/facebook/post-967072595456761-03.jpg",
+        "/assets/images/facebook/post-967072595456761-04.jpg",
+        "/assets/images/facebook/post-967072595456761-05.jpg",
+        "/assets/images/facebook/post-967072595456761-06.jpg",
+        "/assets/images/facebook/post-967072595456761-07.jpg",
+        "/assets/images/facebook/post-967072595456761-08.jpg",
+        "/assets/images/facebook/post-967072595456761-09.jpg",
+        "/assets/images/facebook/post-967072595456761-10.jpg",
+        "/assets/images/facebook/post-967072595456761-11.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/967072595456761"
+    },
+    {
       "id": "reel-911039707617936",
       "type": "video",
       "date": "3 novembre 2024",
@@ -305,6 +504,104 @@
       "url": "https://www.facebook.com/100064620877860/videos/pcb.967072595456761/911039707617936",
       "createdAt": "2024-11-02T23:07:53+0000",
       "duration": "0:26"
+    },
+    {
+      "id": "post-966848295479191",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-02",
+      "createdAt": "2024-11-02T15:31:35+0000",
+      "text": "Tous en mission !",
+      "images": [
+        "/assets/images/facebook/post-966848295479191-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966848295479191"
+    },
+    {
+      "id": "post-966371075526913",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-02",
+      "createdAt": "2024-11-02T00:07:54+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-966371075526913-01.jpg",
+        "/assets/images/facebook/post-966371075526913-02.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966371075526913"
+    },
+    {
+      "id": "post-966370688860285",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-02",
+      "createdAt": "2024-11-02T00:07:31+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-966370688860285-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966370688860285"
+    },
+    {
+      "id": "post-966370392193648",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-02",
+      "createdAt": "2024-11-02T00:06:58+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-966370392193648-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966370392193648"
+    },
+    {
+      "id": "post-966369545527066",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-02",
+      "createdAt": "2024-11-02T00:04:57+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-966369545527066-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966369545527066"
+    },
+    {
+      "id": "post-966367242193963",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-02",
+      "createdAt": "2024-11-02T00:00:02+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-966367242193963-01.jpg",
+        "/assets/images/facebook/post-966367242193963-02.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966367242193963"
+    },
+    {
+      "id": "post-966366952193992",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-01",
+      "createdAt": "2024-11-01T23:59:30+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-966366952193992-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966366952193992"
+    },
+    {
+      "id": "post-966365625527458",
+      "type": "post",
+      "date": "2 novembre 2024",
+      "isoDate": "2024-11-01",
+      "createdAt": "2024-11-01T23:56:10+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-966365625527458-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/966365625527458"
     },
     {
       "id": "reel-905872641110943",
@@ -359,6 +656,66 @@
       "embedAspect": "9/16"
     },
     {
+      "id": "post-954995096664511",
+      "type": "post",
+      "date": "18 octobre 2024",
+      "isoDate": "2024-10-18",
+      "createdAt": "2024-10-18T04:02:36+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-954995096664511-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/954995096664511"
+    },
+    {
+      "id": "post-954993893331298",
+      "type": "post",
+      "date": "18 octobre 2024",
+      "isoDate": "2024-10-18",
+      "createdAt": "2024-10-18T04:00:21+0000",
+      "text": "https://www.midilibre.fr/2024/10/11/la-mission-famissio-de-la-paroisse-saint-jacques-12253698.php",
+      "images": [
+        "/assets/images/facebook/post-954993893331298-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/954993893331298"
+    },
+    {
+      "id": "post-954993239998030",
+      "type": "post",
+      "date": "18 octobre 2024",
+      "isoDate": "2024-10-18",
+      "createdAt": "2024-10-18T03:59:13+0000",
+      "text": "https://www.diocese-mende.fr/des-familles-missionnaires-dans-nos-paroisses/",
+      "images": [
+        "/assets/images/facebook/post-954993239998030-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/954993239998030"
+    },
+    {
+      "id": "post-954992146664806",
+      "type": "post",
+      "date": "18 octobre 2024",
+      "isoDate": "2024-10-18",
+      "createdAt": "2024-10-18T03:57:18+0000",
+      "text": "Les diocèses de Mende, de St Flour et de Rodez (ainsi que la paroisse de Vimoutiers dans le diocèse Séez) se préparent à accueillir Famissio dans 8 jours !). Merci les amis !",
+      "images": [
+        "/assets/images/facebook/post-954992146664806-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/954992146664806"
+    },
+    {
+      "id": "post-902694878561200",
+      "type": "post",
+      "date": "9 août 2024",
+      "isoDate": "2024-08-09",
+      "createdAt": "2024-08-09T09:45:13+0000",
+      "text": "Pèlerinages, processions : enquête sur le grand retour de la piété populaire",
+      "images": [
+        "/assets/images/facebook/post-902694878561200-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/902694878561200"
+    },
+    {
       "id": "reel-985290502562919",
       "type": "video",
       "date": "20 novembre 2023",
@@ -381,6 +738,66 @@
       "url": "https://www.facebook.com/DioceseFrejusToulon/videos/1536814513738213/"
     },
     {
+      "id": "post-727118862785470",
+      "type": "post",
+      "date": "19 novembre 2023",
+      "isoDate": "2023-11-19",
+      "createdAt": "2023-11-19T19:17:54+0000",
+      "text": "Merci Monseigneur Bozo pour votre enthousiasme et votre confiance !",
+      "images": [
+        "/assets/images/facebook/post-727118862785470-01.jpg",
+        "/assets/images/facebook/post-727118862785470-02.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/727118862785470"
+    },
+    {
+      "id": "post-724932763004080",
+      "type": "post",
+      "date": "16 novembre 2023",
+      "isoDate": "2023-11-16",
+      "createdAt": "2023-11-16T06:47:15+0000",
+      "text": "https://www.vaticannews.va/fr/pape/news/2023-11/audience-generale-pape-zele-apostolique-joie-evangile-annonce.html",
+      "images": [
+        "/assets/images/facebook/post-724932763004080-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/724932763004080"
+    },
+    {
+      "id": "post-720257030138320",
+      "type": "post",
+      "date": "8 novembre 2023",
+      "isoDate": "2023-11-08",
+      "createdAt": "2023-11-08T10:34:21+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-720257030138320-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/720257030138320"
+    },
+    {
+      "id": "post-720011553496201",
+      "type": "post",
+      "date": "7 novembre 2023",
+      "isoDate": "2023-11-07",
+      "createdAt": "2023-11-07T22:04:37+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-720011553496201-01.jpg",
+        "/assets/images/facebook/post-720011553496201-02.jpg",
+        "/assets/images/facebook/post-720011553496201-03.jpg",
+        "/assets/images/facebook/post-720011553496201-04.jpg",
+        "/assets/images/facebook/post-720011553496201-05.jpg",
+        "/assets/images/facebook/post-720011553496201-06.jpg",
+        "/assets/images/facebook/post-720011553496201-07.jpg",
+        "/assets/images/facebook/post-720011553496201-08.jpg",
+        "/assets/images/facebook/post-720011553496201-09.jpg",
+        "/assets/images/facebook/post-720011553496201-10.jpg",
+        "/assets/images/facebook/post-720011553496201-11.jpg",
+        "/assets/images/facebook/post-720011553496201-12.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/720011553496201"
+    },
+    {
       "id": "reel-744595844378824",
       "type": "video",
       "date": "7 novembre 2023",
@@ -394,6 +811,18 @@
       "duration": "2:42"
     },
     {
+      "id": "post-720002046830485",
+      "type": "post",
+      "date": "7 novembre 2023",
+      "isoDate": "2023-11-07",
+      "createdAt": "2023-11-07T21:34:57+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-720002046830485-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/720002046830485"
+    },
+    {
       "id": "reel-2820980758080142",
       "type": "video",
       "date": "7 novembre 2023",
@@ -405,6 +834,18 @@
       "url": "https://www.facebook.com/1658721876291826/videos/2820980758080142",
       "embeddable": true,
       "embedAspect": "16/9"
+    },
+    {
+      "id": "post-720000233497333",
+      "type": "post",
+      "date": "7 novembre 2023",
+      "isoDate": "2023-11-07",
+      "createdAt": "2023-11-07T21:28:27+0000",
+      "text": "https://www.lamontagne.fr/bonnat-23220/actualites/famissio-a-la-rencontre-du-relais-paroissial_14394969/",
+      "images": [
+        "/assets/images/facebook/post-720000233497333-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/720000233497333"
     },
     {
       "id": "reel-304183125727592",
@@ -446,6 +887,72 @@
       "embedAspect": "9/16"
     },
     {
+      "id": "post-674427631387927",
+      "type": "post",
+      "date": "26 août 2023",
+      "isoDate": "2023-08-26",
+      "createdAt": "2023-08-26T08:20:52+0000",
+      "text": "Nouvelle fiche sur la misericorde\n\nPour avoir accès à la formation complète, rendez vous sur notre site internet (lien en bio) dans l'onglet \"Formation\".",
+      "images": [
+        "/assets/images/facebook/post-674427631387927-01.jpg",
+        "/assets/images/facebook/post-674427631387927-02.jpg",
+        "/assets/images/facebook/post-674427631387927-03.jpg",
+        "/assets/images/facebook/post-674427631387927-04.jpg",
+        "/assets/images/facebook/post-674427631387927-05.jpg",
+        "/assets/images/facebook/post-674427631387927-06.jpg",
+        "/assets/images/facebook/post-674427631387927-07.jpg",
+        "/assets/images/facebook/post-674427631387927-08.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/674427631387927"
+    },
+    {
+      "id": "post-674426984721325",
+      "type": "post",
+      "date": "26 août 2023",
+      "isoDate": "2023-08-26",
+      "createdAt": "2023-08-26T08:19:16+0000",
+      "text": "Nouvelle fiche sur la misericorde\n\nPour avoir accès à la formation complète, rendez vous sur notre site internet (lien en bio) dans l'onglet \"Formation\".",
+      "images": [
+        "/assets/images/facebook/post-674426984721325-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/674426984721325"
+    },
+    {
+      "id": "post-622263549937669",
+      "type": "post",
+      "date": "29 mai 2023",
+      "isoDate": "2023-05-29",
+      "createdAt": "2023-05-29T19:43:11+0000",
+      "text": "Pourquoi Dieu s'est fait homme ? On y répond dans ce post.\nPour l'avoir en complet, rendez vous sur notre site internet (lien en bio) dans l'onglet \"Formation\"",
+      "images": [
+        "/assets/images/facebook/post-622263549937669-01.jpg",
+        "/assets/images/facebook/post-622263549937669-02.jpg",
+        "/assets/images/facebook/post-622263549937669-03.jpg",
+        "/assets/images/facebook/post-622263549937669-04.jpg",
+        "/assets/images/facebook/post-622263549937669-05.jpg",
+        "/assets/images/facebook/post-622263549937669-06.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/622263549937669"
+    },
+    {
+      "id": "post-609429231221101",
+      "type": "post",
+      "date": "8 mai 2023",
+      "isoDate": "2023-05-08",
+      "createdAt": "2023-05-08T07:37:07+0000",
+      "text": "Un peu de théologie ? \n\nLe sujet de la Trinité est assez complexe donc n'hésitez pas à vous rendre sur notre site internet pour accéder aux formations plus approfondies !",
+      "images": [
+        "/assets/images/facebook/post-609429231221101-01.jpg",
+        "/assets/images/facebook/post-609429231221101-02.jpg",
+        "/assets/images/facebook/post-609429231221101-03.jpg",
+        "/assets/images/facebook/post-609429231221101-04.jpg",
+        "/assets/images/facebook/post-609429231221101-05.jpg",
+        "/assets/images/facebook/post-609429231221101-06.jpg",
+        "/assets/images/facebook/post-609429231221101-07.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/609429231221101"
+    },
+    {
       "id": "reel-1307980096449944",
       "type": "reel",
       "date": "15 avril 2023",
@@ -459,6 +966,101 @@
       "embedAspect": "9/16"
     },
     {
+      "id": "post-593845489446142",
+      "type": "post",
+      "date": "10 avril 2023",
+      "isoDate": "2023-04-10",
+      "createdAt": "2023-04-10T18:59:34+0000",
+      "text": "Bloquez vos agendas !\n\nPour la prochaine mission, nous serons accueillis par Monseigneur Bozo dans son diocèse. \n\nFamissio sera dans les paroisses d'Aubusson, Bourganeuf, Gouzon, Guéret, La Souterraine et Pierre-Buffière.\n\nUne journée diocésaine aura lieu le lundi 30 octobre après-midi avec un grand spectacle scénique sur le thème des ostentions. \n\nVenez vous ressourcer, creuser votre foi et vivre une semaine de joie !",
+      "images": [
+        "/assets/images/facebook/post-593845489446142-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/593845489446142"
+    },
+    {
+      "id": "post-588892703274754",
+      "type": "post",
+      "date": "1 avril 2023",
+      "isoDate": "2023-04-01",
+      "createdAt": "2023-04-01T16:28:52+0000",
+      "text": "La pêche du 1er avril a vraiment été  miraculeuse, la moisson abondante à Villeneuve la Garenne! Nous rendons grâce",
+      "images": [
+        "/assets/images/facebook/post-588892703274754-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/588892703274754"
+    },
+    {
+      "id": "post-588785983285426",
+      "type": "post",
+      "date": "1 avril 2023",
+      "isoDate": "2023-04-01",
+      "createdAt": "2023-04-01T13:02:10+0000",
+      "text": "Disciples missionnaires un 1er avril !!",
+      "images": [
+        "/assets/images/facebook/post-588785983285426-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/588785983285426"
+    },
+    {
+      "id": "post-573019164862108",
+      "type": "post",
+      "date": "4 mars 2023",
+      "isoDate": "2023-03-04",
+      "createdAt": "2023-03-04T22:06:51+0000",
+      "text": "Voici la formation du mois : les preuves de l'existence de Dieu.\nN'hésitez pas à vous rendre sur notre site internet pour accéder aux formations plus approfondies !",
+      "images": [
+        "/assets/images/facebook/post-573019164862108-01.jpg",
+        "/assets/images/facebook/post-573019164862108-02.jpg",
+        "/assets/images/facebook/post-573019164862108-03.jpg",
+        "/assets/images/facebook/post-573019164862108-04.jpg",
+        "/assets/images/facebook/post-573019164862108-05.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/573019164862108"
+    },
+    {
+      "id": "post-565906758906682",
+      "type": "post",
+      "date": "21 février 2023",
+      "isoDate": "2023-02-21",
+      "createdAt": "2023-02-21T14:39:21+0000",
+      "text": "Entre février et août 2023, 8 thématiques de formation vous seront proposées. \nVous en aurez chaque mois un aperçu sur ce compte. N'hésitez pas à vous rendre sur notre site internet pour accéder aux formations plus approfondies !",
+      "images": [
+        "/assets/images/facebook/post-565906758906682-01.jpg",
+        "/assets/images/facebook/post-565906758906682-02.jpg",
+        "/assets/images/facebook/post-565906758906682-03.jpg",
+        "/assets/images/facebook/post-565906758906682-04.jpg",
+        "/assets/images/facebook/post-565906758906682-05.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/565906758906682"
+    },
+    {
+      "id": "post-561964675967557",
+      "type": "post",
+      "date": "15 février 2023",
+      "isoDate": "2023-02-15",
+      "createdAt": "2023-02-15T19:01:32+0000",
+      "text": "Famissio dans les Yvelines !",
+      "images": [
+        "/assets/images/facebook/post-561964675967557-01.jpg",
+        "/assets/images/facebook/post-561964675967557-02.jpg",
+        "/assets/images/facebook/post-561964675967557-03.jpg",
+        "/assets/images/facebook/post-561964675967557-04.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/561964675967557"
+    },
+    {
+      "id": "post-561964109300947",
+      "type": "post",
+      "date": "15 février 2023",
+      "isoDate": "2023-02-15",
+      "createdAt": "2023-02-15T19:00:35+0000",
+      "text": "Famissio sur les pistes et les télésièges !",
+      "images": [
+        "/assets/images/facebook/post-561964109300947-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/561964109300947"
+    },
+    {
       "id": "reel-555580466522294",
       "type": "reel",
       "date": "5 février 2023",
@@ -470,6 +1072,161 @@
       "url": "https://www.facebook.com/reel/555580466522294/",
       "embeddable": true,
       "embedAspect": "9/16"
+    },
+    {
+      "id": "post-544475631049795",
+      "type": "post",
+      "date": "21 janvier 2023",
+      "isoDate": "2023-01-21",
+      "createdAt": "2023-01-21T18:04:10+0000",
+      "text": "Merci cher Marc-Antoine pour ce témoignage...et pour ces missions Famissio que tu accompagnes fidèlement !",
+      "images": [
+        "/assets/images/facebook/post-544475631049795-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/544475631049795"
+    },
+    {
+      "id": "post-538061431691215",
+      "type": "post",
+      "date": "11 janvier 2023",
+      "isoDate": "2023-01-11",
+      "createdAt": "2023-01-11T22:04:54+0000",
+      "text": "Merci Pape François !!",
+      "images": [
+        "/assets/images/facebook/post-538061431691215-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/538061431691215"
+    },
+    {
+      "id": "post-535188618645163",
+      "type": "post",
+      "date": "7 janvier 2023",
+      "isoDate": "2023-01-07",
+      "createdAt": "2023-01-07T07:34:55+0000",
+      "text": "Nous rendons grâce pour ces moments inoubliables !",
+      "images": [
+        "/assets/images/facebook/post-535188618645163-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/535188618645163"
+    },
+    {
+      "id": "post-531546129009412",
+      "type": "post",
+      "date": "1 janvier 2023",
+      "isoDate": "2023-01-01",
+      "createdAt": "2023-01-01T10:48:34+0000",
+      "text": "Merci Benoît XVI pour le don de votre vie !\n\n\"Mais la foi est un don qui nous est donné pour être partagé ; elle est un talent reçu afin qu’il porte du fruit ; elle est une lumière qui ne doit pas demeurer cachée mais illuminer toute la maison. Elle est le don le plus important qui nous a été fait au cours de notre existence et que nous ne pouvons pas conserver pour nous-mêmes\". Benoît XVI",
+      "images": [
+        "/assets/images/facebook/post-531546129009412-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/531546129009412"
+    },
+    {
+      "id": "post-516425990521426",
+      "type": "post",
+      "date": "12 décembre 2022",
+      "isoDate": "2022-12-12",
+      "createdAt": "2022-12-12T22:24:32+0000",
+      "text": "Ce We, Famissio annonçait Noël à Lyon (69), Hyères (83), Versailles (78) et Villeneuve-La-Garenne (92). Toujours une joie de partager ces journées de mission avec des paroisses !",
+      "images": [
+        "/assets/images/facebook/post-516425990521426-01.jpg",
+        "/assets/images/facebook/post-516425990521426-02.jpg",
+        "/assets/images/facebook/post-516425990521426-03.jpg",
+        "/assets/images/facebook/post-516425990521426-04.jpg",
+        "/assets/images/facebook/post-516425990521426-05.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/516425990521426"
+    },
+    {
+      "id": "post-510055421158483",
+      "type": "post",
+      "date": "4 décembre 2022",
+      "isoDate": "2022-12-04",
+      "createdAt": "2022-12-04T21:36:13+0000",
+      "text": "Vivement la prochaine journée de mission du 10 décembre avec les paroissiens de St Joseph de Villeneuve la Garenne pour annoncer la joie de Noël !",
+      "images": [
+        "/assets/images/facebook/post-510055421158483-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/510055421158483"
+    },
+    {
+      "id": "post-510053771158648",
+      "type": "post",
+      "date": "4 décembre 2022",
+      "isoDate": "2022-12-04",
+      "createdAt": "2022-12-04T21:32:39+0000",
+      "text": "Il y a 15 jours avec les paroissiens de St Joseph de Villeneuve-La-Garenne : une journée merveilleuse et fructueuse, pleine de fraternité, de joie et d'annonce de l'amour du Seigneur !",
+      "images": [
+        "/assets/images/facebook/post-510053771158648-01.jpg",
+        "/assets/images/facebook/post-510053771158648-02.jpg",
+        "/assets/images/facebook/post-510053771158648-03.jpg",
+        "/assets/images/facebook/post-510053771158648-04.jpg",
+        "/assets/images/facebook/post-510053771158648-05.jpg",
+        "/assets/images/facebook/post-510053771158648-06.jpg",
+        "/assets/images/facebook/post-510053771158648-07.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/510053771158648"
+    },
+    {
+      "id": "post-493507246146634",
+      "type": "post",
+      "date": "11 novembre 2022",
+      "isoDate": "2022-11-11",
+      "createdAt": "2022-11-11T11:01:43+0000",
+      "text": "Les 7 groupes pour la mission dans le diocèse de Digne.\n\nDésolé pour ceux qui l'ont déjà vu, mais j'ai du la supprimer.\n#famissio \nPour plus d'information, rejoignez nous sur : Instagram : https://www.instagram.com/famissio/ Facebook : https://www.facebook.com/famissio YouTube : https://www.youtube.com/channel/UChOz-FSMT3n6Z8ici3hAFhQ Site : https://famissio-99.webself.net",
+      "images": [
+        "/assets/images/facebook/post-493507246146634-01.jpg",
+        "/assets/images/facebook/post-493507246146634-02.jpg",
+        "/assets/images/facebook/post-493507246146634-03.jpg",
+        "/assets/images/facebook/post-493507246146634-04.jpg",
+        "/assets/images/facebook/post-493507246146634-05.jpg",
+        "/assets/images/facebook/post-493507246146634-06.jpg",
+        "/assets/images/facebook/post-493507246146634-07.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/493507246146634"
+    },
+    {
+      "id": "post-492432126254146",
+      "type": "post",
+      "date": "9 novembre 2022",
+      "isoDate": "2022-11-09",
+      "createdAt": "2022-11-09T20:19:20+0000",
+      "text": "Témoignages de la mission dans le diocèse de Digne. \n\n#famissio\nPour plus d'information, rejoignez nous sur : Instagram : https://www.instagram.com/famissio/ Facebook : https://www.facebook.com/famissio YouTube : https://www.youtube.com/channel/UChOz-FSMT3n6Z8ici3hAFhQ \nSite : https://famissio-99.webself.net",
+      "images": [
+        "/assets/images/facebook/post-492432126254146-01.jpg",
+        "/assets/images/facebook/post-492432126254146-02.jpg",
+        "/assets/images/facebook/post-492432126254146-03.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/492432126254146"
+    },
+    {
+      "id": "post-491050493058976",
+      "type": "post",
+      "date": "7 novembre 2022",
+      "isoDate": "2022-11-07",
+      "createdAt": "2022-11-07T19:49:24+0000",
+      "text": "Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent.\nMarc 10,13\n\n#famissio \nMerci à @_amen.fr pour la photo.\nPour plus d'information, rejoignez nous sur : Instagram : https://www.instagram.com/famissio/ Facebook : https://www.facebook.com/famissio YouTube : https://www.youtube.com/channel/UChOz-FSMT3n6Z8ici3hAFhQ Site : https://famissio-99.webself.net",
+      "images": [
+        "/assets/images/facebook/post-491050493058976-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/491050493058976"
+    },
+    {
+      "id": "post-490207979809894",
+      "type": "post",
+      "date": "6 novembre 2022",
+      "isoDate": "2022-11-06",
+      "createdAt": "2022-11-06T18:07:21+0000",
+      "text": "6 photos pour 6 journées incroyables.\nNous tenons à remercier les 7 paroisses pour leur accueil formidable et l'ensemble du diocèse pour leur mobilisation.\n\n#famissio \nPour plus d'information, rejoignez nous sur : Instagram : https://www.instagram.com/famissio/ Facebook : https://www.facebook.com/famissio YouTube : https://www.youtube.com/channel/UChOz-FSMT3n6Z8ici3hAFhQ Site : https://famissio-99.webself.net",
+      "images": [
+        "/assets/images/facebook/post-490207979809894-01.jpg",
+        "/assets/images/facebook/post-490207979809894-02.jpg",
+        "/assets/images/facebook/post-490207979809894-03.jpg",
+        "/assets/images/facebook/post-490207979809894-04.jpg",
+        "/assets/images/facebook/post-490207979809894-05.jpg",
+        "/assets/images/facebook/post-490207979809894-06.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/490207979809894"
     },
     {
       "id": "reel-1159823828263773",
@@ -524,6 +1281,47 @@
       "embedAspect": "9/16"
     },
     {
+      "id": "post-473850121445680",
+      "type": "post",
+      "date": "15 octobre 2022",
+      "isoDate": "2022-10-15",
+      "createdAt": "2022-10-15T18:22:27+0000",
+      "text": "240 famissionaires prêts à mettre le feu dans le diocèse de Digne ! 🔥🔥",
+      "images": [
+        "/assets/images/facebook/post-473850121445680-01.jpg",
+        "/assets/images/facebook/post-473850121445680-02.jpg",
+        "/assets/images/facebook/post-473850121445680-03.jpg",
+        "/assets/images/facebook/post-473850121445680-04.jpg",
+        "/assets/images/facebook/post-473850121445680-05.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/473850121445680"
+    },
+    {
+      "id": "post-468243572006335",
+      "type": "post",
+      "date": "8 octobre 2022",
+      "isoDate": "2022-10-08",
+      "createdAt": "2022-10-08T17:20:48+0000",
+      "text": "La prochaine mission Toussaint 2022 aura lieu dans le diocèse de Digne-les-Bains du 29 octobre au 4 novembre 2022 !!!\n\nPour la Toussaint 2022, Monseigneur Bozo a envoyé Famissio vers le diocèse de Digne-les-Bains, dans les Alpes de Haute-Provence. \nMonseigneur Nault nous a proposé d'accompagner 9 de ses  paroisses : Manosque, Oraison, Saint Auban-Les mées-Château-Arnoux-Peyruis, Barcelonnette, Colmars-Allos, Céreste-Saint Michel, l'Observatoire-Reillanne, Digne, Banon, Forcalquier\n                                               \nUn diocèse dynamique qui a le feu !!\n\nAu programme \nUne journée diocésaine, des temps de prière, une journée famille dans chaque paroisse, de nombreux temps de mission, des très belles veillées, un après-midi dans un EPADH, ...\n\nPour plus d'information, rejoignez nous sur : Instagram : https://www.instagram.com/famissio/ Facebook : https://www.facebook.com/famissio YouTube : https://www.youtube.com/channel/UChOz-FSMT3n6Z8ici3hAFhQ Site : https://famissio-99.webself.net",
+      "images": [
+        "/assets/images/facebook/post-468243572006335-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/468243572006335"
+    },
+    {
+      "id": "post-463459025818123",
+      "type": "post",
+      "date": "2 octobre 2022",
+      "isoDate": "2022-10-02",
+      "createdAt": "2022-10-02T20:15:57+0000",
+      "text": "Congrès Mission 2022 : Famissio a eu l'honneur de former les collégiens présents et de leur faire expérimenter la mission ! De jeunes missionnaires plein de promesses !\nAteliers et table ronde pour partager cette joie de la mission vécue en famille ont permis de beaux échanges.\nBravo aux organisateurs du Congrès Mission !",
+      "images": [
+        "/assets/images/facebook/post-463459025818123-01.jpg",
+        "/assets/images/facebook/post-463459025818123-02.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/463459025818123"
+    },
+    {
       "id": "reel-754867032476878",
       "type": "reel",
       "date": "25 septembre 2022",
@@ -537,6 +1335,116 @@
       "embedAspect": "9/16"
     },
     {
+      "id": "post-557063616219710",
+      "type": "post",
+      "date": "25 septembre 2022",
+      "isoDate": "2022-09-25",
+      "createdAt": "2022-09-25T13:33:30+0000",
+      "text": "Bravo et merci cher Xavier Vermersche pour ton engagement ! Te voilà diacre en vue du sacerdoce ! Nous nous rappellerons toujours ces beaux moments de mission partagés à St Joseph des 4 Routes l'an dernier !!",
+      "images": [
+        "/assets/images/facebook/post-557063616219710-01.jpg",
+        "/assets/images/facebook/post-557063616219710-02.jpg",
+        "/assets/images/facebook/post-557063616219710-03.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/557063616219710"
+    },
+    {
+      "id": "post-501870648405674",
+      "type": "post",
+      "date": "6 juillet 2022",
+      "isoDate": "2022-07-05",
+      "createdAt": "2022-07-05T22:02:43+0000",
+      "text": "Pape François : \"«l’évangélisation se fonde sur le témoignage de l’amour fraternel»",
+      "images": [
+        "/assets/images/facebook/post-501870648405674-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/501870648405674"
+    },
+    {
+      "id": "post-501842985075107",
+      "type": "post",
+      "date": "5 juillet 2022",
+      "isoDate": "2022-07-05",
+      "createdAt": "2022-07-05T21:11:31+0000",
+      "text": "Merci Étienne Grenet pour ces belles paroles. \nOui, tous missionnaires et tous responsables. \nLa mission nous presse !",
+      "images": [
+        "/assets/images/facebook/post-501842985075107-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/501842985075107"
+    },
+    {
+      "id": "post-493988035860602",
+      "type": "post",
+      "date": "24 juin 2022",
+      "isoDate": "2022-06-24",
+      "createdAt": "2022-06-24T13:05:51+0000",
+      "text": "https://www.revuemission.fr/re-enchanter-le-monde-lurgence-du-missionnaire/",
+      "images": [
+        "/assets/images/facebook/post-493988035860602-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/493988035860602"
+    },
+    {
+      "id": "post-493918375867568",
+      "type": "post",
+      "date": "24 juin 2022",
+      "isoDate": "2022-06-24",
+      "createdAt": "2022-06-24T10:56:42+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-493918375867568-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/493918375867568"
+    },
+    {
+      "id": "post-491481282777944",
+      "type": "post",
+      "date": "21 juin 2022",
+      "isoDate": "2022-06-20",
+      "createdAt": "2022-06-20T22:34:15+0000",
+      "text": "Une belle première rencontre avec les paroissiens de St Joseph de Villeneuve la Garenne pour préparer une mission sur l'année 2022-2023.\nUne mission pleine de promesse !\nMerci Père Olivier pour votre accueil !",
+      "images": [
+        "/assets/images/facebook/post-491481282777944-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/491481282777944"
+    },
+    {
+      "id": "post-474003974525675",
+      "type": "post",
+      "date": "25 mai 2022",
+      "isoDate": "2022-05-25",
+      "createdAt": "2022-05-25T15:56:42+0000",
+      "text": "À l'année prochaine !!",
+      "images": [
+        "/assets/images/facebook/post-474003974525675-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/474003974525675"
+    },
+    {
+      "id": "post-473989084527164",
+      "type": "post",
+      "date": "25 mai 2022",
+      "isoDate": "2022-05-25",
+      "createdAt": "2022-05-25T15:30:05+0000",
+      "text": "La première mission Famissio 92 vient de s'achever par une journée pleine de joie, d'entrain, d'audace et de rencontres. Les paroissiens ont découvert combien témoigner de sa foi rendait heureux et pouvait porter du fruit. Ils ont eu la chance, lors de la dernière journée, de voir une femme demander le baptême, une petite fille demander à rejoindre le catéchisme, un adolescent manifester son désir d'être présent dans une aumônerie. Ils avaient soif de Dieu, ces habitants ! Ils attendaient la présence de témoins pour savoir où trouver la nourriture spirituelle dont ils avaient besoin.\n\nLe curé, le Père Jean-Baptiste, a pris les choses en main, mobilisé ses paroissiens et suscité l'enthousiasme. Les veillées de ces 5 journées ont été variées, recueillies et animées de façon extraordinaire. Les coeurs ont été touchés. La paroisse Saint Joseph des 4 Routes prépare d'ores et déjà des journées de missions pour l'année 2022-2023. Elle a le feu !\n\nQuant à Famissio 92, en route vers St Joseph de Villeneuve-La-Garenne !",
+      "images": [
+        "/assets/images/facebook/post-473989084527164-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/473989084527164"
+    },
+    {
+      "id": "post-471942638065142",
+      "type": "post",
+      "date": "22 mai 2022",
+      "isoDate": "2022-05-22",
+      "createdAt": "2022-05-22T14:33:35+0000",
+      "text": "Témoignage du Père Jean-Baptiste Sallé de Chou, curé de la paroisse St Joseph des 4 Routes d'Asnières, où Famissio a fait 5 week-end pendant l'année 2021-2022.\nUne belle aventure se termine !!!",
+      "images": [
+        "/assets/images/facebook/post-471942638065142-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/471942638065142"
+    },
+    {
       "id": "reel-738504853821414",
       "type": "video",
       "date": "22 mai 2022",
@@ -548,6 +1456,256 @@
       "url": "https://www.facebook.com/1658721876291826/videos/738504853821414",
       "embeddable": true,
       "embedAspect": "9/16"
+    },
+    {
+      "id": "post-471752584750814",
+      "type": "post",
+      "date": "22 mai 2022",
+      "isoDate": "2022-05-22",
+      "createdAt": "2022-05-22T08:35:26+0000",
+      "text": "Voilà une très belle journée qui vient clore magnifiquement l'année de mission à St Joseph des 4 routes à Asnières  ! Nous rendons grâce pour Clémentine venue demander à se préparer au baptême, pour Clara qui veut faire du catéchisme et son frère de l 'aumônerie, pour cette paroisse qui sort et va continuer à sortir de son église et annoncer l'évangile aux extrémités de la Terre !! Gloire à Dieu !",
+      "images": [
+        "/assets/images/facebook/post-471752584750814-01.jpg",
+        "/assets/images/facebook/post-471752584750814-02.jpg",
+        "/assets/images/facebook/post-471752584750814-03.jpg",
+        "/assets/images/facebook/post-471752584750814-04.jpg",
+        "/assets/images/facebook/post-471752584750814-05.jpg",
+        "/assets/images/facebook/post-471752584750814-06.jpg",
+        "/assets/images/facebook/post-471752584750814-07.jpg",
+        "/assets/images/facebook/post-471752584750814-08.jpg",
+        "/assets/images/facebook/post-471752584750814-09.jpg",
+        "/assets/images/facebook/post-471752584750814-10.jpg",
+        "/assets/images/facebook/post-471752584750814-11.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/471752584750814"
+    },
+    {
+      "id": "post-471172681475471",
+      "type": "post",
+      "date": "21 mai 2022",
+      "isoDate": "2022-05-21",
+      "createdAt": "2022-05-21T12:41:49+0000",
+      "text": "Partout, toujours et en tout temps, proclamons les merveilles de Dieu !",
+      "images": [
+        "/assets/images/facebook/post-471172681475471-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/471172681475471"
+    },
+    {
+      "id": "post-470063721586367",
+      "type": "post",
+      "date": "19 mai 2022",
+      "isoDate": "2022-05-19",
+      "createdAt": "2022-05-19T21:39:26+0000",
+      "text": "Vive la mission !! Bravo les Champenois !",
+      "images": [
+        "/assets/images/facebook/post-470063721586367-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/470063721586367"
+    },
+    {
+      "id": "post-440416127884460",
+      "type": "post",
+      "date": "4 avril 2022",
+      "isoDate": "2022-04-04",
+      "createdAt": "2022-04-04T15:39:28+0000",
+      "text": "L'Esprit saint agit comme il le veut, quand il le veut et où il le veut. » Pape François",
+      "images": [
+        "/assets/images/facebook/post-440416127884460-01.jpg",
+        "/assets/images/facebook/post-440416127884460-02.jpg",
+        "/assets/images/facebook/post-440416127884460-03.jpg",
+        "/assets/images/facebook/post-440416127884460-04.jpg",
+        "/assets/images/facebook/post-440416127884460-05.jpg",
+        "/assets/images/facebook/post-440416127884460-06.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/440416127884460"
+    },
+    {
+      "id": "post-439344007991672",
+      "type": "post",
+      "date": "2 avril 2022",
+      "isoDate": "2022-04-02",
+      "createdAt": "2022-04-02T21:48:16+0000",
+      "text": "Malgré le froid polaire, nous avons pleinement profité de cette belle journée missionnaire avec la paroisse St Joseph des 4 routes d'Asnières !",
+      "images": [
+        "/assets/images/facebook/post-439344007991672-01.jpg",
+        "/assets/images/facebook/post-439344007991672-02.jpg",
+        "/assets/images/facebook/post-439344007991672-03.jpg",
+        "/assets/images/facebook/post-439344007991672-04.jpg",
+        "/assets/images/facebook/post-439344007991672-05.jpg",
+        "/assets/images/facebook/post-439344007991672-06.jpg",
+        "/assets/images/facebook/post-439344007991672-07.jpg",
+        "/assets/images/facebook/post-439344007991672-08.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/439344007991672"
+    },
+    {
+      "id": "post-435558758370197",
+      "type": "post",
+      "date": "27 mars 2022",
+      "isoDate": "2022-03-27",
+      "createdAt": "2022-03-27T17:22:23+0000",
+      "text": "Un beau we à Ars avec les responsables de Famissio pour prier et préparer les prochaines missions !",
+      "images": [
+        "/assets/images/facebook/post-435558758370197-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/435558758370197"
+    },
+    {
+      "id": "post-409313314328075",
+      "type": "post",
+      "date": "14 février 2022",
+      "isoDate": "2022-02-14",
+      "createdAt": "2022-02-14T16:49:34+0000",
+      "text": "3e journée de Famissio 92 !!",
+      "images": [
+        "/assets/images/facebook/post-409313314328075-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/409313314328075"
+    },
+    {
+      "id": "post-408766991049374",
+      "type": "post",
+      "date": "13 février 2022",
+      "isoDate": "2022-02-13",
+      "createdAt": "2022-02-13T21:43:09+0000",
+      "text": "La joie des rencontres vécues pleinement avec les paroissiens de St Joseph des 4 Routes. Pas de doute, une paroisse devenue bien missionnaire avec son pasteur de feu !!",
+      "images": [
+        "/assets/images/facebook/post-408766991049374-01.jpg",
+        "/assets/images/facebook/post-408766991049374-02.jpg",
+        "/assets/images/facebook/post-408766991049374-03.jpg",
+        "/assets/images/facebook/post-408766991049374-04.jpg",
+        "/assets/images/facebook/post-408766991049374-05.jpg",
+        "/assets/images/facebook/post-408766991049374-06.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/408766991049374"
+    },
+    {
+      "id": "post-408168851109188",
+      "type": "post",
+      "date": "13 février 2022",
+      "isoDate": "2022-02-12",
+      "createdAt": "2022-02-12T23:14:06+0000",
+      "text": "Quelle belle journée avec la paroisse d'Asnières St Joseph des 4 routes, paroisse dont les enfants du caté nous ont tous édifiés avec leur zèle missionnaire !\nMission qui s'est clôturée avec une veillée de prière pour les malades. Splendide !",
+      "images": [
+        "/assets/images/facebook/post-408168851109188-01.jpg",
+        "/assets/images/facebook/post-408168851109188-02.jpg",
+        "/assets/images/facebook/post-408168851109188-03.jpg",
+        "/assets/images/facebook/post-408168851109188-04.jpg",
+        "/assets/images/facebook/post-408168851109188-05.jpg",
+        "/assets/images/facebook/post-408168851109188-06.jpg",
+        "/assets/images/facebook/post-408168851109188-07.jpg",
+        "/assets/images/facebook/post-408168851109188-08.jpg",
+        "/assets/images/facebook/post-408168851109188-09.jpg",
+        "/assets/images/facebook/post-408168851109188-10.jpg",
+        "/assets/images/facebook/post-408168851109188-11.jpg",
+        "/assets/images/facebook/post-408168851109188-12.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/408168851109188"
+    },
+    {
+      "id": "post-376422277617179",
+      "type": "post",
+      "date": "22 décembre 2021",
+      "isoDate": "2021-12-22",
+      "createdAt": "2021-12-22T15:41:26+0000",
+      "text": "Ah ces beaux chants de Noël sur le marché de Bois Colombes : réchauffer les cœurs dans ce froid glacial et annoncer les messes de Noël. Une bonne occasion pour les habitants du quartier de venir chanter avec nous et de nous \"commander\" les chants traditionnels qui ont bercé leur enfance ! Merci les jeunes d'avoir bravé ce froid !",
+      "images": [
+        "/assets/images/facebook/post-376422277617179-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/376422277617179"
+    },
+    {
+      "id": "post-376396490953091",
+      "type": "post",
+      "date": "22 décembre 2021",
+      "isoDate": "2021-12-22",
+      "createdAt": "2021-12-22T14:52:14+0000",
+      "text": "Chant de Noël sur le marché de Bois-Colombes",
+      "images": [
+        "/assets/images/facebook/post-376396490953091-01.jpg",
+        "/assets/images/facebook/post-376396490953091-02.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/376396490953091"
+    },
+    {
+      "id": "post-372178954708178",
+      "type": "post",
+      "date": "15 décembre 2021",
+      "isoDate": "2021-12-15",
+      "createdAt": "2021-12-15T20:28:09+0000",
+      "text": "Merci à l'Oeuvre des Campagnes pour cet article !",
+      "images": [
+        "/assets/images/facebook/post-372178954708178-01.jpg",
+        "/assets/images/facebook/post-372178954708178-02.jpg",
+        "/assets/images/facebook/post-372178954708178-03.jpg",
+        "/assets/images/facebook/post-372178954708178-04.jpg",
+        "/assets/images/facebook/post-372178954708178-05.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/372178954708178"
+    },
+    {
+      "id": "post-370235368235870",
+      "type": "post",
+      "date": "12 décembre 2021",
+      "isoDate": "2021-12-12",
+      "createdAt": "2021-12-12T16:13:44+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-370235368235870-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/370235368235870"
+    },
+    {
+      "id": "post-367162948543112",
+      "type": "post",
+      "date": "7 décembre 2021",
+      "isoDate": "2021-12-07",
+      "createdAt": "2021-12-07T21:59:47+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-367162948543112-01.jpg",
+        "/assets/images/facebook/post-367162948543112-02.jpg",
+        "/assets/images/facebook/post-367162948543112-03.jpg",
+        "/assets/images/facebook/post-367162948543112-04.jpg",
+        "/assets/images/facebook/post-367162948543112-05.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/367162948543112"
+    },
+    {
+      "id": "post-366436791949061",
+      "type": "post",
+      "date": "6 décembre 2021",
+      "isoDate": "2021-12-06",
+      "createdAt": "2021-12-06T17:14:41+0000",
+      "text": "Famissio 92 a vécu samedi une nouvelle splendide journée de mission avec la communauté paroissiale de St Joseph des 4 routes à Asnières. Bravant la pluie, nous avons chanté tous ensemble dans la rue des chants de Noël, sommes allés à la rencontre des habitants du quartier, invités à participer à l'émouvante veillée, animée par un groupe de Gospel de Colombes et magnifiée par les beaux témoignages de conversion d'Ekaterina et de Père Joseph. Merci Seigneur !!",
+      "images": [
+        "/assets/images/facebook/post-366436791949061-01.jpg",
+        "/assets/images/facebook/post-366436791949061-02.jpg",
+        "/assets/images/facebook/post-366436791949061-03.jpg",
+        "/assets/images/facebook/post-366436791949061-04.jpg",
+        "/assets/images/facebook/post-366436791949061-05.jpg",
+        "/assets/images/facebook/post-366436791949061-06.jpg",
+        "/assets/images/facebook/post-366436791949061-07.jpg",
+        "/assets/images/facebook/post-366436791949061-08.jpg",
+        "/assets/images/facebook/post-366436791949061-09.jpg",
+        "/assets/images/facebook/post-366436791949061-10.jpg",
+        "/assets/images/facebook/post-366436791949061-11.jpg",
+        "/assets/images/facebook/post-366436791949061-12.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/366436791949061"
+    },
+    {
+      "id": "post-349248660334541",
+      "type": "post",
+      "date": "9 novembre 2021",
+      "isoDate": "2021-11-09",
+      "createdAt": "2021-11-09T21:14:57+0000",
+      "text": "Une belle journée en perspective !!",
+      "images": [
+        "/assets/images/facebook/post-349248660334541-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/349248660334541"
     },
     {
       "id": "reel-248337744011935",
@@ -615,6 +1773,30 @@
       "embedAspect": "9/16"
     },
     {
+      "id": "post-341461307779943",
+      "type": "post",
+      "date": "28 octobre 2021",
+      "isoDate": "2021-10-28",
+      "createdAt": "2021-10-28T14:22:25+0000",
+      "text": "Après Famissio, Pierre-Alexandre se lance dans une aventure exceptionnelle ! Bon Vent Pierre-Alexandre !",
+      "images": [
+        "/assets/images/facebook/post-341461307779943-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/341461307779943"
+    },
+    {
+      "id": "post-339996007926473",
+      "type": "post",
+      "date": "26 octobre 2021",
+      "isoDate": "2021-10-26",
+      "createdAt": "2021-10-26T09:48:32+0000",
+      "text": "Les programmes de la mission Toussaint 2021 !!",
+      "images": [
+        "/assets/images/facebook/post-339996007926473-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/339996007926473"
+    },
+    {
       "id": "reel-390669529431262",
       "type": "video",
       "date": "23 octobre 2021",
@@ -626,6 +1808,44 @@
       "url": "https://www.facebook.com/1658721876291826/videos/390669529431262",
       "embeddable": true,
       "embedAspect": "16/9"
+    },
+    {
+      "id": "post-337014564891284",
+      "type": "post",
+      "date": "21 octobre 2021",
+      "isoDate": "2021-10-21",
+      "createdAt": "2021-10-21T16:49:08+0000",
+      "text": "N'hésitez pas à inviter !!",
+      "images": [
+        "/assets/images/facebook/post-337014564891284-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/337014564891284"
+    },
+    {
+      "id": "post-336413831618024",
+      "type": "post",
+      "date": "20 octobre 2021",
+      "isoDate": "2021-10-20",
+      "createdAt": "2021-10-20T18:57:04+0000",
+      "text": "Le kit du missionnaire",
+      "images": [
+        "/assets/images/facebook/post-336413831618024-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/336413831618024"
+    },
+    {
+      "id": "post-331240762135331",
+      "type": "post",
+      "date": "12 octobre 2021",
+      "isoDate": "2021-10-12",
+      "createdAt": "2021-10-12T18:55:05+0000",
+      "text": "1er samedi missionnaire avec la paroisse St Joseph des 4 routes !! \nRejoignez-nous pour les prochains samedis !!!\nParoisse Saint-Joseph des 4 Routes",
+      "images": [
+        "/assets/images/facebook/post-331240762135331-01.jpg",
+        "/assets/images/facebook/post-331240762135331-02.jpg",
+        "/assets/images/facebook/post-331240762135331-03.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/331240762135331"
     },
     {
       "id": "reel-871552083558091",
@@ -668,6 +1888,171 @@
         "/assets/images/facebook/post-331240745468666-18.jpg"
       ],
       "url": "https://www.facebook.com/album.php?fbid=331240745468666&id=1658721876291826&aid=1073741830"
+    },
+    {
+      "id": "post-303810398211701",
+      "type": "post",
+      "date": "1 septembre 2021",
+      "isoDate": "2021-09-01",
+      "createdAt": "2021-09-01T06:27:59+0000",
+      "text": "Merci Père Medhi pour votre vie donnée, merci pour ces si beaux moments passés dans votre paroisse l'an dernier, merci pour votre joie, pour cette foi qui vous animait et emmenait ceux que vous rencontriez. Reposez en paix Père Medhi !",
+      "images": [
+        "/assets/images/facebook/post-303810398211701-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/303810398211701"
+    },
+    {
+      "id": "post-258883469371061",
+      "type": "post",
+      "date": "27 juin 2021",
+      "isoDate": "2021-06-27",
+      "createdAt": "2021-06-27T12:30:43+0000",
+      "text": "La mission à St Joseph des 4 routes d'Asnières se prépare !",
+      "images": [
+        "/assets/images/facebook/post-258883469371061-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/258883469371061"
+    },
+    {
+      "id": "post-256928622899879",
+      "type": "post",
+      "date": "24 juin 2021",
+      "isoDate": "2021-06-24",
+      "createdAt": "2021-06-24T17:41:24+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-256928622899879-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/256928622899879"
+    },
+    {
+      "id": "post-200022921923783",
+      "type": "post",
+      "date": "31 mars 2021",
+      "isoDate": "2021-03-31",
+      "createdAt": "2021-03-31T12:29:14+0000",
+      "text": "Merci Marie-Dauphine Caron de nous avoir emmenés au Ciel l'an dernier lors de la mission de La Toussaint à Alençon grâce au récit que vous nous avez fait de la vie de votre fille Anne-Gabrielle !",
+      "images": [
+        "/assets/images/facebook/post-200022921923783-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/200022921923783"
+    },
+    {
+      "id": "post-193395915919817",
+      "type": "post",
+      "date": "21 mars 2021",
+      "isoDate": "2021-03-21",
+      "createdAt": "2021-03-21T17:12:24+0000",
+      "text": "Un beau WE à Ars pour préparer les missions à venir : temps de prière, ateliers de réflexion, enseignement de Monseigneur de Germay et du Père Gillet, belle messe de notre aumônier le Père Jean-Pierre Barrière devant le cœur du curé d'Ars : nous avons le feu 🔥🔥",
+      "images": [
+        "/assets/images/facebook/post-193395915919817-01.jpg",
+        "/assets/images/facebook/post-193395915919817-02.jpg",
+        "/assets/images/facebook/post-193395915919817-03.jpg",
+        "/assets/images/facebook/post-193395915919817-04.jpg",
+        "/assets/images/facebook/post-193395915919817-05.jpg",
+        "/assets/images/facebook/post-193395915919817-06.jpg",
+        "/assets/images/facebook/post-193395915919817-07.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/193395915919817"
+    },
+    {
+      "id": "post-174529171139825",
+      "type": "post",
+      "date": "22 février 2021",
+      "isoDate": "2021-02-22",
+      "createdAt": "2021-02-22T12:46:10+0000",
+      "text": "#https://famissio-99.webself.net/missionweek-end",
+      "images": [
+        "/assets/images/facebook/post-174529171139825-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/174529171139825"
+    },
+    {
+      "id": "post-137434124849330",
+      "type": "post",
+      "date": "29 décembre 2020",
+      "isoDate": "2020-12-29",
+      "createdAt": "2020-12-29T13:22:28+0000",
+      "text": "https://youtu.be/9dWTvgYE7u0",
+      "images": [
+        "/assets/images/facebook/post-137434124849330-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/137434124849330"
+    },
+    {
+      "id": "post-118182743441135",
+      "type": "post",
+      "date": "26 novembre 2020",
+      "isoDate": "2020-11-26",
+      "createdAt": "2020-11-26T21:03:49+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-118182743441135-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/118182743441135"
+    },
+    {
+      "id": "post-117045876888155",
+      "type": "post",
+      "date": "24 novembre 2020",
+      "isoDate": "2020-11-24",
+      "createdAt": "2020-11-24T21:31:27+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-117045876888155-01.jpg",
+        "/assets/images/facebook/post-117045876888155-02.jpg",
+        "/assets/images/facebook/post-117045876888155-03.jpg",
+        "/assets/images/facebook/post-117045876888155-04.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/117045876888155"
+    },
+    {
+      "id": "post-117037436888999",
+      "type": "post",
+      "date": "24 novembre 2020",
+      "isoDate": "2020-11-24",
+      "createdAt": "2020-11-24T20:59:16+0000",
+      "text": "",
+      "images": [
+        "/assets/images/facebook/post-117037436888999-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/117037436888999"
+    },
+    {
+      "id": "post-117032883556121",
+      "type": "post",
+      "date": "24 novembre 2020",
+      "isoDate": "2020-11-24",
+      "createdAt": "2020-11-24T20:43:06+0000",
+      "text": "https://famissio-99.webself.net/",
+      "images": [
+        "/assets/images/facebook/post-117032883556121-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/117032883556121"
+    },
+    {
+      "id": "post-108655921060484",
+      "type": "post",
+      "date": "14 novembre 2020",
+      "isoDate": "2020-11-14",
+      "createdAt": "2020-11-14T17:49:31+0000",
+      "text": "Deuxième mission dans l'Orne Toussaint 2020\nEcouché, Alençon, le Mêle-sur-Sarthe\n\n Quatre paroisses devaient accueillir Creuse ta foi... jusqu'à l'arrivée du COVID qui a perturbé le projet initial ! Les paroisses du Mêle-sur-Sarthe (Père Pascal Durand) et de L'Aigle (Père Stéphane Cailliaux) ont annoncé la Bonne Nouvelle sans les missionnaires qui se sont alors répartis entre Alençon (Père Loïc Gicquel des Touches) et Ecouché (Père Alexis de Brébisson). Chacune de ces deux paroisses a accueilli quarante-cinq missionnaires pour une semaine de feu !",
+      "images": [
+        "/assets/images/facebook/post-108655921060484-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/108655921060484"
+    },
+    {
+      "id": "post-108653614394048",
+      "type": "post",
+      "date": "14 novembre 2020",
+      "isoDate": "2020-11-14",
+      "createdAt": "2020-11-14T17:44:18+0000",
+      "text": "Mission dans la Creuse : La Toussaint 2019\n\nUne merveilleuse première mission nous a conduits dans la Creuse, dans un environnement très rural qui nous a beaucoup touchés. Nous avons été accueillis par le Père Jean-Pierre Barrière qui nous a fait la joie de nous rejoindre l'année suivante dans l'Orne. Nous étions alors un groupe d'une trentaine de personnes avec 3 familles, de nombreux jeunes et 2 séminaristes de la Castille à Toulon : Edouard Maillard et Marc-Antoine Ludwig.",
+      "images": [
+        "/assets/images/facebook/post-108653614394048-01.jpg"
+      ],
+      "url": "https://www.facebook.com/1658721876291826/posts/108653614394048"
     }
   ]
 }
