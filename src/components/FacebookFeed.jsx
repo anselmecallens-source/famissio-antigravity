@@ -737,7 +737,7 @@ function FbPostCard({ post, onOpenLightbox }) {
       >
         <span style={{ fontSize: 11, color: '#9ca3af', fontWeight: 500 }}>
           {isVideoLike
-            ? isEmbeddable
+            ? isEmbeddable || post.videoSrc
               ? 'Lecture directe sur le site'
               : 'Ouverture sur Facebook'
             : 'Cliquer pour agrandir'}
