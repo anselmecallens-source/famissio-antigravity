@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import {
   X,
   ChevronLeft,
@@ -10,12 +10,20 @@ import {
   Images,
   LayoutGrid,
   Facebook,
+  Play,
 } from 'lucide-react';
 import { FACEBOOK_PAGE, FACEBOOK_POSTS } from '../data/facebookPosts';
 
 const INITIAL_COUNT = 6;
+const PAGE_STEP = 6;
 
 /* ─── Helpers ─────────────────────────────────────────────────────────────── */
+
+function extractNumericId(raw) {
+  if (!raw) return '';
+  const m = String(raw).match(/(\d{10,})/);
+  return m ? m[1] : String(raw);
+}
 
 function buildVideoEmbedUrl(url, width = 225) {
   if (!url) return null;
@@ -27,6 +35,28 @@ function buildVideoEmbedUrl(url, width = 225) {
       width: String(width),
     }).toString()
   );
+}
+
+function mergePosts(basePosts, livePosts) {
+  if (!Array.isArray(livePosts) || livePosts.length === 0) return basePosts;
+  const byId = new Map();
+  // Garder d'abord les archives locales (images HD locales fiables)
+  for (const post of basePosts) {
+    const key = extractNumericId(post.id);
+    if (key) byId.set(key, post);
+  }
+  // Ajouter uniquement les publications vraiment nouvelles issues du flux temps réel
+  for (const post of livePosts) {
+    const key = extractNumericId(post.id);
+    if (!key || byId.has(key)) continue;
+    byId.set(key, post);
+  }
+  return Array.from(byId.values()).sort((a, b) => {
+    const ta = new Date(a.createdAt || a.isoDate || 0).getTime();
+    const tb = new Date(b.createdAt || b.isoDate || 0).getTime();
+    if (tb !== ta) return tb - ta;
+    return extractNumericId(b.id).localeCompare(extractNumericId(a.id));
+  });
 }
 
 /* ─── Lightbox plein écran ────────────────────────────────────────────────── */
@@ -333,8 +363,107 @@ function PhotoCarousel({ images, caption, onOpenLightbox }) {
 
 function InlineReelPlayer({ post }) {
   const [loaded, setLoaded] = useState(false);
-  const embedWidth = 225;
-  const embedUrl = buildVideoEmbedUrl(post.url, embedWidth);
+  const isEmbeddable = post.embeddable !== false;
+  const isLandscape = post.embedAspect === '16/9';
+  const embedWidth = isLandscape ? 320 : 225;
+  const embedUrl = isEmbeddable ? buildVideoEmbedUrl(post.url, embedWidth) : null;
+
+  // Pour les réels utilisant une musique sous licence bloquée en embed par Facebook
+  if (!isEmbeddable) {
+    return (
+      <a
+        href={post.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Regarder la vidéo sur Facebook : ${post.text || 'Réel Famissio'}`}
+        style={{
+          position: 'relative',
+          display: 'block',
+          width: '100%',
+          aspectRatio: '4 / 5',
+          borderRadius: 12,
+          overflow: 'hidden',
+          background: '#0f1115',
+          textDecoration: 'none',
+        }}
+      >
+        {post.thumbnail && (
+          <img
+            src={post.thumbnail}
+            alt={post.text || 'Réel Facebook Famissio'}
+            loading="lazy"
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              objectPosition: post.objectPosition || 'center center',
+              display: 'block',
+            }}
+          />
+        )}
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            background: 'linear-gradient(to top, rgba(10,10,14,0.72) 0%, rgba(10,10,14,0.2) 50%, rgba(10,10,14,0.12) 100%)',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: 12,
+            padding: 16,
+          }}
+        >
+          <span
+            style={{
+              width: 58,
+              height: 58,
+              borderRadius: '50%',
+              background: 'rgba(200, 41, 4, 0.92)',
+              color: '#fff',
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              boxShadow: '0 8px 24px rgba(0,0,0,0.4)',
+            }}
+          >
+            <Play size={24} fill="#fff" style={{ marginLeft: 3 }} />
+          </span>
+          <span
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 6,
+              background: 'rgba(15, 17, 21, 0.8)',
+              color: '#fff',
+              fontSize: 12,
+              fontWeight: 600,
+              padding: '6px 12px',
+              borderRadius: 999,
+              border: '1px solid rgba(255,255,255,0.2)',
+            }}
+          >
+            <ExternalLink size={12} />
+            Voir sur Facebook
+          </span>
+        </div>
+        <span
+          style={{
+            position: 'absolute',
+            bottom: 10,
+            left: 10,
+            right: 10,
+            textAlign: 'center',
+            fontSize: 10,
+            color: 'rgba(255,255,255,0.85)',
+            textShadow: '0 1px 4px rgba(0,0,0,0.7)',
+          }}
+        >
+          Audio protégé · lecture directe sur Facebook
+        </span>
+      </a>
+    );
+  }
 
   return (
     <div
@@ -363,27 +492,48 @@ function InlineReelPlayer({ post }) {
             height: '100%',
             objectFit: 'cover',
             opacity: 0.65,
-            filter: 'blur(1px)',
+            filter: 'blur(2px)',
           }}
         />
       )}
 
-      {/* Conteneur exact 9:16 centré pour coller au ratio natif du Réel Facebook */}
+      {/* Arrière-plan flouté doux pour les vidéos paysage 16:9 */}
+      {isLandscape && post.thumbnail && (
+        <img
+          src={post.thumbnail}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          style={{
+            position: 'absolute',
+            inset: 0,
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            opacity: 0.28,
+            filter: 'blur(14px)',
+            transform: 'scale(1.1)',
+          }}
+        />
+      )}
+
+      {/* Conteneur au ratio natif exact (9:16 pour Réels, 16:9 pour Vidéos paysage) */}
       <div
         style={{
           position: 'relative',
-          height: '100%',
-          aspectRatio: '9 / 16',
-          maxWidth: '100%',
+          ...(isLandscape
+            ? { width: '100%', aspectRatio: '16 / 9' }
+            : { height: '100%', aspectRatio: '9 / 16', maxWidth: '100%' }),
           background: '#000',
           overflow: 'hidden',
           borderRadius: 8,
+          zIndex: 1,
         }}
       >
         {embedUrl && (
           <iframe
             src={embedUrl}
-            title={post.text || 'Réel Facebook Famissio'}
+            title={post.text || 'Vidéo Facebook Famissio'}
             loading="lazy"
             onLoad={() => setLoaded(true)}
             style={{
@@ -406,8 +556,10 @@ function InlineReelPlayer({ post }) {
 /* ─── Carte d'une publication ─────────────────────────────────────────────── */
 
 function FbPostCard({ post, onOpenLightbox }) {
-  const isReel = post.type === 'reel' || post.type === 'video';
-  const hasImages = !isReel && Array.isArray(post.images) && post.images.length > 0;
+  const isVideoLike = post.type === 'reel' || post.type === 'video';
+  const isVideo = post.type === 'video';
+  const isEmbeddable = post.embeddable !== false;
+  const hasImages = !isVideoLike && Array.isArray(post.images) && post.images.length > 0;
 
   return (
     <article
@@ -479,16 +631,22 @@ function FbPostCard({ post, onOpenLightbox }) {
             fontWeight: 700,
             textTransform: 'uppercase',
             letterSpacing: '0.06em',
-            color: isReel ? '#1877f2' : '#c82904',
-            background: isReel ? '#eff6ff' : '#fff4ef',
+            color: isVideoLike ? '#1877f2' : '#c82904',
+            background: isVideoLike ? '#eff6ff' : '#fff4ef',
             borderRadius: 999,
             padding: '4px 9px',
           }}
         >
-          {isReel ? (
+          {isVideoLike ? (
             <>
               <Film size={12} />
-              {post.duration ? `Réel · ${post.duration}` : 'Réel'}
+              {isVideo
+                ? post.duration
+                  ? `Vidéo · ${post.duration}`
+                  : 'Vidéo'
+                : post.duration
+                  ? `Réel · ${post.duration}`
+                  : 'Réel'}
             </>
           ) : (
             <>
@@ -521,7 +679,7 @@ function FbPostCard({ post, onOpenLightbox }) {
 
       {/* Média */}
       <div style={{ padding: '0 12px 12px' }}>
-        {isReel ? (
+        {isVideoLike ? (
           <InlineReelPlayer post={post} />
         ) : hasImages ? (
           <PhotoCarousel
@@ -551,7 +709,11 @@ function FbPostCard({ post, onOpenLightbox }) {
         }}
       >
         <span style={{ fontSize: 11, color: '#9ca3af', fontWeight: 500 }}>
-          {isReel ? 'Lecture directe sur le site' : 'Cliquer pour agrandir'}
+          {isVideoLike
+            ? isEmbeddable
+              ? 'Lecture directe sur le site'
+              : 'Ouverture sur Facebook'
+            : 'Cliquer pour agrandir'}
         </span>
 
         <a
@@ -589,11 +751,34 @@ export default function FacebookFeed() {
   const [filter, setFilter] = useState('all'); // 'all' | 'reel' | 'post'
   const [visibleCount, setVisibleCount] = useState(INITIAL_COUNT);
   const [lightbox, setLightbox] = useState(null);
+  const [livePosts, setLivePosts] = useState([]);
 
-  const reelCount = FACEBOOK_POSTS.filter((p) => p.type === 'reel' || p.type === 'video').length;
-  const photoCount = FACEBOOK_POSTS.filter((p) => p.type === 'post').length;
+  // Optionnel : fusionne automatiquement les toutes dernières publications
+  // si la fonction Cloudflare Pages `/api/facebook` est configurée avec FACEBOOK_PAGE_TOKEN.
+  useEffect(() => {
+    let active = true;
+    fetch('/api/facebook')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((payload) => {
+        if (!active || !payload || !Array.isArray(payload.posts) || payload.posts.length === 0) {
+          return;
+        }
+        setLivePosts(payload.posts);
+      })
+      .catch(() => {
+        // Mode statique normal : aucune erreur visible pour le visiteur.
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
-  const filteredPosts = FACEBOOK_POSTS.filter((p) => {
+  const allPosts = useMemo(() => mergePosts(FACEBOOK_POSTS, livePosts), [livePosts]);
+
+  const reelCount = allPosts.filter((p) => p.type === 'reel' || p.type === 'video').length;
+  const photoCount = allPosts.filter((p) => p.type === 'post').length;
+
+  const filteredPosts = allPosts.filter((p) => {
     if (filter === 'reel') return p.type === 'reel' || p.type === 'video';
     if (filter === 'post') return p.type === 'post';
     return true;
@@ -609,8 +794,8 @@ export default function FacebookFeed() {
   };
 
   const tabs = [
-    { id: 'all', label: `Tout (${FACEBOOK_POSTS.length})`, icon: LayoutGrid },
-    { id: 'reel', label: `Réels (${reelCount})`, icon: Film },
+    { id: 'all', label: `Tout (${allPosts.length})`, icon: LayoutGrid },
+    { id: 'reel', label: `Réels & Vidéos (${reelCount})`, icon: Film },
     { id: 'post', label: `Photos (${photoCount})`, icon: Images },
   ];
 
@@ -684,8 +869,8 @@ export default function FacebookFeed() {
           >
             Les dernières nouvelles
           </h2>
-          <p style={{ fontSize: 14, color: '#6b7280', maxWidth: 520, margin: '0 auto' }}>
-            Réels en lecture directe et albums photos récents issus de notre page Facebook.
+          <p style={{ fontSize: 14, color: '#6b7280', maxWidth: 540, margin: '0 auto' }}>
+            Réels en lecture directe, reportages et albums photos issus de notre page Facebook (actualisation automatique).
           </p>
 
           {/* Filtres */}
@@ -700,7 +885,7 @@ export default function FacebookFeed() {
               gap: 8,
               background: '#fff',
               padding: 5,
-              borderRadius: 999,
+              borderRadius: 24,
               border: '1px solid #e5e7eb',
               boxShadow: '0 2px 8px rgba(0,0,0,0.04)',
             }}
@@ -759,7 +944,7 @@ export default function FacebookFeed() {
           {hasMore && (
             <button
               type="button"
-              onClick={() => setVisibleCount((n) => n + 3)}
+              onClick={() => setVisibleCount((n) => n + PAGE_STEP)}
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -781,7 +966,7 @@ export default function FacebookFeed() {
             </button>
           )}
 
-          {isExpanded && !hasMore && (
+          {isExpanded && (
             <button
               type="button"
               onClick={() => setVisibleCount(INITIAL_COUNT)}
