@@ -102,6 +102,7 @@ function normalizeGraphPosts(postsData, videosData) {
       thumbnail: thumb || undefined,
       url: permalink,
       embeddable: vid.embeddable !== false,
+      ...(vid.embeddable === false && vid.source ? { videoSrc: vid.source } : {}),
       embedAspect,
       source: 'graph-live',
     });
@@ -150,7 +151,7 @@ export async function onRequestGet({ env }) {
     const videosParams = new URLSearchParams({
       access_token: token,
       limit: '25',
-      fields: 'id,description,title,created_time,permalink_url,length,embeddable,picture,thumbnails{uri,is_preferred,width,height}',
+      fields: 'id,description,title,created_time,permalink_url,length,embeddable,source,picture,thumbnails{uri,is_preferred,width,height}',
     });
 
     const [postsRes, videosRes] = await Promise.all([
