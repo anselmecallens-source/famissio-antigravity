@@ -18,8 +18,9 @@ const CHECK_ONLY = process.argv.includes('--check');
 
 function extractNumericId(raw) {
   if (!raw) return '';
-  const m = String(raw).match(/(\d{10,})/);
-  return m ? m[1] : String(raw);
+  // Les IDs de posts Graph sont composites « PAGEID_POSTID » : garder le dernier segment.
+  const parts = String(raw).match(/\d{10,}/g);
+  return parts ? parts[parts.length - 1] : String(raw);
 }
 
 function formatFrenchDate(isoString) {
@@ -370,11 +371,11 @@ async function syncViaGraphApi(token, existingIds) {
     console.warn(`  ! Albums non récupérés : ${err.message}`);
   }
   console.log(`Graph API : ${allAlbums.length} albums photos.`);
-  const skipAlbum = /photos de profil|photos de couverture|profile pictures|cover photos|photos du journal|timeline photos/i;
+  const skipAlbum = /photos de profil|photos de couverture|profile pictures|cover photos|photos du journal|timeline photos|téléchargements mobiles|mobile uploads|^photos$/i;
   for (const album of allAlbums) {
     const numId = extractNumericId(album.id);
-    if (!numId || existingIds.has(numId)) continue;
-    if (!album.count || skipAlbum.test(album.name || '')) continue;
+    if (!numId || numId === PAGE_ID || existingIds.has(numId)) continue;
+    if (!album.count || skipAlbum.test((album.name || '').trim())) continue;
     const remoteImages = [];
     for (const photo of album.photos?.data || []) {
       const best = (photo.images || []).slice().sort((a, b) => (b.width || 0) - (a.width || 0))[0];
