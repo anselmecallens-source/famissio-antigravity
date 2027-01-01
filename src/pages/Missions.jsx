@@ -185,8 +185,7 @@ const MissionsPage = () => {
       Famissionnaires comme paroissiens accueillants, nous rentrons tous le coeur en joie, avec l'irrésistible envie de vivre la mission dans notre quotidien.
       
       Gloire à Dieu. Et vive la mission !`,
-      video: null,
-      videoPending: true,
+      video: '7hMb_vJhZrA',
       links: [
         { name: 'La Montagne (Cosnac)', url: '/assets/Articles%20missions/La%20Montagne%20-%20Cosnac%202026.jpg' },
         { name: 'La Montagne (Brive Holywins)', url: '/assets/Articles%20missions/La%20Montagne%20-%20Brive%20Holywins%202026.jpg' },
